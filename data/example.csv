@@ -1,0 +1,15 @@
+seq,type,bid_ticks,ask_ticks,bid_size,ask_size,price_ticks,quantity
+1,BOOK,100,102,10,30,,
+2,SAMPLE,,,,,,
+3,TRADE,,,,,100,2
+4,TRADE,,,,,100,3
+5,SAMPLE,,,,,,
+6,BOOK,104,108,30,10,,
+7,TRADE,,,,,107,1
+8,SAMPLE,,,,,,
+9,TRADE,,,,,108,4
+10,SAMPLE,,,,,,
+11,BOOK,110,112,20,20,,
+12,SAMPLE,,,,,,
+13,TRADE,,,,,111,2
+14,SAMPLE,,,,,,

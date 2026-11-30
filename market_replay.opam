@@ -1,0 +1,9 @@
+opam-version: "2.0"
+synopsis: "An educational event-driven market feature engine"
+description: "Deterministic replay, a static dependency planner, rolling features, a reference implementation and comparative benchmarks."
+depends: [
+  "ocaml" {>= "4.14.0"}
+  "dune" {>= "3.8"}
+]
+build: [["dune" "build" "-j" jobs]]
+run-test: [["dune" "runtest"]]

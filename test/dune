@@ -1,0 +1,4 @@
+(test
+ (name test_market_replay)
+ (libraries market_replay)
+ (deps ../data/example.csv ../data/example.expected.csv))

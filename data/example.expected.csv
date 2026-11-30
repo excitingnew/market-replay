@@ -1,0 +1,7 @@
+seq,mid_ticks,spread_ticks,book_imbalance,trade_count,volume,mean_trade_price_ticks,vwap_ticks,mean_trade_minus_mid_ticks,min_trade_price_ticks,max_trade_price_ticks,trade_price_range_ticks
+2,101,2,-0.5,0,0,NA,NA,NA,NA,NA,NA
+5,101,2,-0.5,2,5,100,100,-1,100,100,0
+8,106,4,0.5,3,6,102.3333333,101.1666667,-0.3333333333,100,107,7
+10,106,4,0.5,3,8,105,104.875,0.6666666667,100,108,8
+12,111,2,0,3,8,105,104.875,0.6666666667,100,108,8
+14,111,2,0,3,7,108.6666667,108.7142857,1,107,111,4
